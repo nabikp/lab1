@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Billing Page with Description</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="square"></div>
+
+  <div class="form-container">
+    <label for="brand">Select Brand:</label>
+    <select id="brand">
+      <option value="HP">HP</option>
+      <option value="Nokia">Nokia</option>
+      <option value="Samsung">Samsung</option>
+      <option value="Motorola">Motorola</option>
+      <option value="Apple">Apple</option>
+    </select>
+    <br><br>
+
+    <!-- Description area -->
+    <div id="brandDescription">Please select a brand to see description.</div>
+    <br>
+
+    <label>Choose Type:</label>
+    <input type="checkbox" id="mobile" value="Mobile"> Mobile
+    <input type="checkbox" id="laptop" value="Laptop"> Laptop
+    <br><br>
+
+    <label for="quantity">Enter Quantity:</label>
+    <input type="text" id="quantity" placeholder="Quantity">
+    <br><br>
+
+    <button id="produceBill">Produce Bill</button>
+  </div>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <!-- Custom Script -->
+  <script src="script.js"></script>
+</body>
+</html>

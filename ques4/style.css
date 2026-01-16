@@ -1,0 +1,28 @@
+body {
+  background-color: black;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 50px;
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  background-color: black;
+  border: 2px solid white;
+  margin: 0 auto 30px auto;
+}
+
+.form-container {
+  background-color: #222;
+  padding: 20px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+#brandDescription {
+  margin-top: 10px;
+  font-style: italic;
+  color: #ffcc00;
+}

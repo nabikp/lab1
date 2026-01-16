@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Table and Image Animation</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    .container {
+      position: relative;
+      display: inline-block;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 300px;
+      margin-bottom: 20px;
+    }
+
+    table, th, td {
+      border: 1px solid black;
+    }
+
+    th, td {
+      padding: 10px;
+      text-align: center;
+    }
+
+    /* Alternate row colors */
+    tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+    tr:nth-child(odd) {
+      background-color: #ffffff;
+    }
+
+    img {
+      width: 150px;
+      display: block;
+      margin: 0 auto;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container" id="moveBox">
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Rank</th>
+      </tr>
+      <tr>
+        <td>Shi Yuqi</td>
+        <td>29</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td>Kunlavut Vitidsarn</td>
+        <td>24</td>
+        <td>2</td>
+      </tr>
+      <tr>
+        <td>Anders Antonsen </td>
+        <td>28</td>
+        <td>3</td>
+      </tr>
+    
+    </table>
+
+    <img src="img1.jpg" alt="Sample Image">
+  </div>
+
+  <button id="moveBtn">Move Right to Left</button>
+
+  <script>
+    $(document).ready(function(){
+      $("#moveBtn").click(function(){
+        $("#moveBox").animate({left: "-=100px"}, "slow");
+      });
+    });
+  </script>
+
+</body>
+</html>

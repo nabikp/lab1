@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Birthday Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="controls">
+    <label for="bgColor">Background Color:</label>
+    <select id="bgColor">
+      <option value="lightpink">Light Pink</option>
+      <option value="lightblue">Light Blue</option>
+      <option value="lightyellow">Light Yellow</option>
+      <option value="lavender">Lavender</option>
+    </select>
+
+    <label for="fontFamily">Font:</label>
+    <select id="fontFamily">
+      <option value="Arial">Arial</option>
+      <option value="Georgia">Georgia</option>
+      <option value="Courier New">Courier New</option>
+      <option value="Times New Roman">Times New Roman</option>
+    </select>
+
+    <label for="fontSize">Font Size:</label>
+    <select id="fontSize">
+      <option value="16px">16px</option>
+      <option value="20px">20px</option>
+      <option value="24px">24px</option>
+      <option value="30px">30px</option>
+    </select>
+
+    <label for="borderStyle">Border Style:</label>
+    <select id="borderStyle">
+      <option value="solid">Solid</option>
+      <option value="dashed">Dashed</option>
+      <option value="dotted">Dotted</option>
+      <option value="double">Double</option>
+    </select>
+
+    <br><br>
+    <label for="customText">Custom Greeting:</label>
+    <input type="text" id="customText" placeholder="Type your greeting here">
+    <button id="updateText">Update Greeting</button>
+  </div>
+
+  <div class="card" id="birthdayCard">
+    <h1 id="greeting">🎉 Happy Birthday! 🎂</h1>
+    <p>Wishing you a day filled with love, laughter, and joy!</p>
+  </div>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <!-- Custom Script -->
+  <script src="script.js"></script>
+</body>
+</html>
